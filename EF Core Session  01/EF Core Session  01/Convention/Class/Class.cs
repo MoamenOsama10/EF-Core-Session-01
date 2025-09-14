@@ -1,0 +1,12 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EF_Core_Session__01.EF_Core_Session__01.Convention
+{
+    internal class Class
+    {
+    }
+}
